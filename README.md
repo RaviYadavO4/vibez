@@ -46,9 +46,9 @@
       <td align="center"><strong>Voice & Mood Search</strong></td>
     </tr>
     <tr>
-      <td><img src="screenshots/splash.png" width="220" alt="Splash Screen"/></td>
-      <td><img src="screenshots/home.png" width="220" alt="Home Screen"/></td>
-      <td><img src="screenshots/search.png" width="220" alt="Search Screen"/></td>
+      <td><img src="screenshots/splash.png" width="220" alt="Splash Screen" style="border-radius: 16px;"/></td>
+      <td><img src="screenshots/home.png" width="220" alt="Home Screen" style="border-radius: 16px;" /></td>
+      <td><img src="screenshots/search.png" width="220" alt="Search Screen" style="border-radius: 16px;" /></td>
     </tr>
     <tr>
       <td align="center"><strong>3D Cube Full Player</strong></td>
@@ -56,9 +56,9 @@
       <td align="center"><strong>Audio Tools & EQ</strong></td>
     </tr>
     <tr>
-      <td><img src="screenshots/player.png" width="220" alt="Player Screen"/></td>
-      <td><img src="screenshots/library.png" width="220" alt="Library Screen"/></td>
-      <td><img src="screenshots/player.png" width="220" alt="Equalizer & Lyrics"/></td>
+      <td><img src="screenshots/player.png" width="220" alt="Player Screen" style="border-radius: 16px;" /></td>
+      <td><img src="screenshots/library.png" width="220" alt="Library Screen" style="border-radius: 16px;" /></td>
+      <td><img src="screenshots/equalizer.png" width="220" alt="Equalizer & Lyrics" style="border-radius: 16px;" /></td>
     </tr>
   </table>
 </div>
@@ -134,7 +134,7 @@ graph TD
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com
+git clone https://github.com/RaviYadavO4/vibez.git
 cd vibez
 
 # 2. Fetch dependencies across all local packages

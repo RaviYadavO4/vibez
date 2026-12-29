@@ -1,30 +1,49 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart';
-
-import 'package:vibez/main.dart';
+import 'package:core/core.dart';
+import 'package:design_system/design_system.dart';
+import 'package:vibez/core/core_app.dart';
+import 'package:vibez/shared/shared_widgets.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  group('VIBEZ UI & Extension Tests', () {
+    test('DurationFormatX formats seconds into MM:SS accurately', () {
+      expect(const Duration(seconds: 65).toMmSs, '01:05');
+      expect(const Duration(minutes: 3, seconds: 42).toMmSs, '03:42');
+      expect(Duration.zero.toMmSs, '00:00');
+    });
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+    test('StringHelperX extracts uppercase initial safely', () {
+      expect('vibez'.initialLetter, 'V');
+      expect(''.initialLetter, 'V');
+    });
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
+    testWidgets(
+      'VibezSectionHeader renders title and triggers action callback',
+      (tester) async {
+        bool tapped = false;
 
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+        await tester.pumpWidget(
+          ProviderScope(
+            child: MaterialApp(
+              theme: AppTheme.darkTheme,
+              home: Scaffold(
+                body: VibezSectionHeader(
+                  title: 'Trending Songs',
+                  actionLabel: 'See all',
+                  onActionTap: () => tapped = true,
+                ),
+              ),
+            ),
+          ),
+        );
+
+        expect(find.text('Trending Songs'), findsOneWidget);
+        expect(find.text('See all'), findsOneWidget);
+
+        await tester.tap(find.text('See all'));
+        await tester.pump();
+        expect(tapped, isTrue);
+      },
+    );
   });
 }
