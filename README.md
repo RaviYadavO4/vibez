@@ -12,12 +12,21 @@
   <a href="https://github.com/RaviYadavO4/vibez/actions/workflows/ci.yml">
   <img src="https://github.com/RaviYadavO4/vibez/actions/workflows/ci.yml/badge.svg" alt="VIBEZ Multi-Module CI/CD" />
 </a>
+<a href="https://github.com/RaviYadavO4/vibez/releases/latest">
+  <img src="https://img.shields.io/github/v/release/RaviYadavO4/vibez" alt="Latest Release" />
+</a>
   <img src="https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/Architecture-Clean%20%2F%20Modular-0052CC" alt="Architecture" />
   <img src="https://img.shields.io/badge/State%20Management-Riverpod-0088CC?logo=flutter&logoColor=white" alt="State Management" />
   <img src="https://img.shields.io/badge/License-MIT-green" alt="License" />
 </p>
+
+ <br />
+
+<a href="https://github.com/RaviYadavO4/vibez/releases/latest">
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_Android_APK-v1.0.0-FF5722?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
+</a>
 
 </div>
 
