@@ -9,6 +9,9 @@
   </p>
 
   <p>
+  <a href="https://github.com/RaviYadavO4/vibez/actions/workflows/ci.yml">
+  <img src="https://github.com/RaviYadavO4/vibez/actions/workflows/ci.yml/badge.svg" alt="VIBEZ Multi-Module CI/CD" />
+</a>
   <img src="https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/Architecture-Clean%20%2F%20Modular-0052CC" alt="Architecture" />
@@ -60,7 +63,7 @@
       <td><img src="screenshots/library.png" width="220" alt="Library Screen" style="border-radius: 16px;" /></td>
       <td><img src="screenshots/equalizer.png" width="220" alt="Equalizer & Lyrics" style="border-radius: 16px;" /></td>
     </tr>
-    
+
   </table>
 </div>
 ---
