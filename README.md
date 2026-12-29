@@ -60,6 +60,7 @@
       <td><img src="screenshots/library.png" width="220" alt="Library Screen" style="border-radius: 16px;" /></td>
       <td><img src="screenshots/equalizer.png" width="220" alt="Equalizer & Lyrics" style="border-radius: 16px;" /></td>
     </tr>
+    
   </table>
 </div>
 ---
